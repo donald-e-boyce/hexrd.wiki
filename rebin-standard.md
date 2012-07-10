@@ -8,9 +8,9 @@
 * caking.py
   * cakingPanel<BR>
     Run button calls self.\_\_cake\_img() => self.\_\_makeImgInfo() => det.polarRebin() <BR>
-    Then brings up cakingPanel
+    Then brings up cakeCanvas
 
-  * cakingPanel<BR>
+* cakingCanvas.py<BR>
     New window with canvas and options panel according to caking type.
 
 ### XRD
