@@ -4,5 +4,11 @@
 
 ## Interface
 
+### GUI
+* caking.py
+  * cakingPanel
+    calls self.__cake_img(), which calls self.__makeImgInfo()
+
+### XRD
 
 ## Discussion
