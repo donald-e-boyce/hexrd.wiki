@@ -1,3 +1,3 @@
 Welcome to the hexrd wiki!
 
-* [Rebin: Standard](rebin standard)
+* [Rebin: Standard](wiki/rebin standard)
