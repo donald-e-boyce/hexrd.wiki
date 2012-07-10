@@ -12,3 +12,6 @@
 ### XRD
 
 ## Discussion
+
+## Issues
+* On Mac:  initial interactor values not always visible
