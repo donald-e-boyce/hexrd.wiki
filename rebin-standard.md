@@ -7,7 +7,7 @@
 ### GUI
 * caking.py
   * cakingPanel
-    calls self.__cake_img(), which calls self.__makeImgInfo()
+    calls self.\_\_cake\_img(), which calls self.\_\_makeImgInfo()
 
 ### XRD
 
