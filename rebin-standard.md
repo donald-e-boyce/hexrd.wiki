@@ -6,8 +6,8 @@
 
 ### GUI
 * caking.py
-  * cakingPanel
-    calls self.\_\_cake\_img(), which calls self.\_\_makeImgInfo()
+  * cakingPanel<BR>
+    Run button calls self.\_\_cake\_img() => self.\_\_makeImgInfo() => det.polarRebin() 
 
 ### XRD
 
