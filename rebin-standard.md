@@ -13,5 +13,9 @@
 
 ## Discussion
 
+## Examples
+### Copper
+<IMG src="rebin-standard-copper.png" alt="standard rebin window">
+
 ## Issues
 * On Mac:  initial interactor values not always visible
