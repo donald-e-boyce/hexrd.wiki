@@ -1,3 +1,8 @@
-Welcome to the hexrd wiki!
+## HEXRD
 
-* [Rebin: Standard](wiki/rebin standard)
+Pages:
+
+* Polar Rebinning
+  * [Rebin: Standard](wiki/rebin standard)
+  * [Rebin: Multiring](wiki/rebin_multiring)
+  * [Rebin: Spherical](wiki/rebin_spherical)
