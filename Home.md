@@ -4,5 +4,5 @@ Pages:
 
 * Polar Rebinning
   * [Rebin: Standard](wiki/rebin standard)
-  * [Rebin: Multiring](wiki/rebin_multiring)
+  * [Rebin: Multiring](wiki/rebin multiring)
   * [Rebin: Spherical](wiki/rebin_spherical)
