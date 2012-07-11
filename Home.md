@@ -3,6 +3,6 @@
 Pages:
 
 * Polar Rebinning
-  * [Rebin: Standard](wiki/rebin standard)
-  * [Rebin: Multiring](wiki/rebin multiring)
+  * [Rebin: Standard](wiki/Rebin Standard)
+  * [Rebin: Multiring](wiki/Rebin Multiring)
   * [Rebin: Spherical](wiki/Rebin Spherical)
