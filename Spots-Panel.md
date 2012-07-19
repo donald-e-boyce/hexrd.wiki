@@ -11,7 +11,7 @@ defines _spotsPanel_ class;
 
 ### XRD
 * Experiment.py<br>
-  * defines _spotOptions_ class and instantiates self._spotOpts (see spotOpts property);
+  * defines _[SpotOptions](wiki/SpotOptions)_ class and instantiates self._spotOpts (see spotOpts property);
   * has _findSpots_ method 
 * spotFinder.py<br>
   see Spots.findSpotsOmegaStack()
