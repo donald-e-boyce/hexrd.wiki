@@ -3,7 +3,7 @@
 <IMG src="tab-spots.png" alt="tab for spot analysis" width=50%>
 
 ## Interface
-This is under development on **exp-spots** branch (boyce fork).
+This is under development on **exp-spots** branch (boyce local fork, can push on request).
 
 ### GUI
 * SpotsPanel.py <br>
