@@ -15,6 +15,7 @@ defines _spotsPanel_ class;
   * has _findSpots_ method 
 * spotFinder.py<br>
   see Spots.findSpotsOmegaStack()
+
 ## Discussion
 
 ## Examples
