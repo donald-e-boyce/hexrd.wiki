@@ -9,6 +9,8 @@
 defines _spotsPanel_ class;
 
 ### XRD
+* Experiment.py<br>
+
 
 ## Discussion
 
