@@ -5,6 +5,8 @@
 ## Interface
 
 ### GUI
+* SpotsPanel.py <br>
+defines _spotsPanel_ class;
 
 ### XRD
 
