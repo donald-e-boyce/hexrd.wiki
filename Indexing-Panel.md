@@ -1,7 +1,7 @@
 ## Interface
 
 ### GUI
-
+Adding two subpanels, one for each indexing method.  Have method selector and run button at top.
 ### XRD
 * indexer.py<br>
 Two choices for indexing:  
