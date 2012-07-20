@@ -8,4 +8,5 @@ Pages:
   * [Rebin: Spherical](wiki/Rebin Spherical)
 
 * Tabs
-  * Spots [Spots Panel](wiki/Spots Panel)
+  * [Spots Panel](wiki/Spots Panel)
+  * [Indexing Panel](wiki/Indexing Panel)
