@@ -1,4 +1,3 @@
-
 ## Interface
 
 ### GUI
@@ -18,21 +17,22 @@ Two choices for indexing:
 >                positionfit=True)
 
   * fiberSearch (indexer.fiberSearch)<br>
->    rMats = IDX.fiberSearch(spotsForIndexing, fsHKLs,
->                            iPhase=0,
->                            nsteps=360,
->                            minCompleteness=minCompl,
->                            minPctClaimed=0.50,
->                            friedelOnly=False,
->                            preserveClaims=False,
->                            dspTol=None,
->                            etaTol=etaTol_fs,
->                            omeTol=omeTol_fs,
->                            doRefinement=True,
->                            doMultiProc=True,
->                            debug=True,
->                            quitAfter=1,
->                            nCPUs=nCPUs)
+
+>       rMats = IDX.fiberSearch(spotsForIndexing, fsHKLs,
+>                               iPhase=0,
+>                               nsteps=360,
+>                               minCompleteness=minCompl,
+>                               minPctClaimed=0.50,
+>                               friedelOnly=False,
+>                               preserveClaims=False,
+>                               dspTol=None,
+>                               etaTol=etaTol_fs,
+>                               omeTol=omeTol_fs,
+>                               doRefinement=True,
+>                               doMultiProc=True,
+>                               debug=True,
+>                               quitAfter=1,
+>                               nCPUs=nCPUs)
 
 ## Discussion
 
