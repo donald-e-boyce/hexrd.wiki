@@ -22,4 +22,4 @@ defines _spotsPanel_ class;
 ### Copper
 
 ## Issues
-* 
+* Run spots using a reader list; have muli-selection capability

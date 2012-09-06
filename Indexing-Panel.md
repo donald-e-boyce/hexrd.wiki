@@ -1,7 +1,12 @@
 ## Interface
+<IMG src="tab-index.png" alt="tab for spot analysis" width=50%>
 
 ### GUI
-Adding two subpanels, one for each indexing method.  Have method selector and run button at top.
+
+* indexPanel.py<br>
+Currently, there two subpanels, one for each indexing method.  The selection button
+enables the appropriate panel and disables the other. 
+
 ### XRD
 * indexer.py<br>
 Two choices for indexing:  
