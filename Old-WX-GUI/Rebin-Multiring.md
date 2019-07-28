@@ -1,5 +1,5 @@
 ## Interface
-<IMG src="rebin-multiring.png" alt="multiring rebin window">
+<IMG src="Images/rebin-multiring.png" alt="multiring rebin window">
 
 ### GUI
 * caking.py
