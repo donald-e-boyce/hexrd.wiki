@@ -3,4 +3,4 @@
 
 ### Packages and Modules
 
-#### Config Package
+* [Config Package](https://github.com/donald-e-boyce/hexrd/wiki/Config-Package)
