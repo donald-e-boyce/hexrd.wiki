@@ -3,12 +3,13 @@ The *config* package is a YAML-based input reader that delivers high level objec
 ## Package Functions
 
 * `config.open(file_name=None)`:
-  returns a list of input sections (YAML documents); 
+  returns a list of input documents (YAML documents); 
 * `config.save(config_list, file_name)`:
   saves a list of documents in a YAML file
 
 ## Modules and Subpackages
 
-* `config.py`: 
-   - `Config class`: baseclass;
+###  `config.py`
+* `Config`: baseclass for all config classes
+  + `__init__(self,doc)`: this class is initialized with a yaml document from the input file
 
