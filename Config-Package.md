@@ -10,6 +10,10 @@ The *config* package is a YAML-based input reader that delivers high level objec
 ## Modules and Subpackages
 
 ###  `config.py`
-* `Config`: baseclass for all config classes
+* `class Config`: baseclass for all config classes
   + `__init__(self,doc)`: this class is initialized with a yaml document from the input file
+  + `get(self, key, default=null))`: `key` is colon-separated string referring to nested items in the input YAML file; you can also return a default value in case `key` is not found
+  + `set(self, key, val)`: set the value associated with `key` to a value
+  + `dump(self, filename)`: write a new YAML file for this section
+
 
