@@ -1,4 +1,4 @@
-The *config* package is a YAML-based input reader that delivers high level objects. Input is a YAML file with multiple documents. When the file is read, a running list of documents is kept, and each new input document is used to update the previous document.
+The *config* package is a YAML-based input reader that delivers high level objects. Input is a YAML file with (possibly) multiple documents. When the file is read, a running list of documents is kept, and each new input document is used to update the previous document.
 
 ## Package Functions
 
