@@ -16,4 +16,16 @@ The *config* package is a YAML-based input reader that delivers high level objec
   + `set(self, key, val)`: set the value associated with `key` to a value
   + `dump(self, filename)`: write a new YAML file for this section
 
+###  `root.py`
+* `class RootConfig`: top-level class for hexrd; 
+  + `analysis_name`: (property [rw]) name of for this analysis
+  + `working_dir`: (property [rw]) current working directory 
+  + `analysis_dir`: (property[r]) directory for this analysis (working_dir + analysis_name)
+  + `multiprocessing`: (property [rw]) number of CPUs to use
+  + `instrument`: (property [r]) the instrument 
+  + `image_series`: (property [r]) the image_series
+  + `find_orientations`: the options for find_orientations
+  + `fit_grains`: the options to fit_grains
+
+
 
