@@ -15,6 +15,7 @@ The *config* package is a YAML-based input reader that delivers high level objec
   + `get(self, key, default=null))`: `key` is colon-separated string referring to nested items in the input YAML file; you can also return a default value in case `key` is not found
   + `set(self, key, val)`: set the value associated with `key` to a value
   + `dump(self, filename)`: write a new YAML file for this section
+  + `dirty`: (property [r]) boolean  indicating that an input value has been changed, so that the state of the config instance no longer reflects the input file
 
 ###  `root.py`
 * `class RootConfig`: top-level class for hexrd; 
