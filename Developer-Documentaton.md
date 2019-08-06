@@ -3,4 +3,5 @@
 
 ### Packages and Modules
 
-* [Config Package](https://github.com/donald-e-boyce/hexrd/wiki/Config-Package)
+* [config](https://github.com/donald-e-boyce/hexrd/wiki/Config-Package)
+* imageseries
