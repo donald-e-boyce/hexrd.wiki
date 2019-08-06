@@ -4,5 +4,5 @@ imageseries package `hexrd.imageseries`
 * [omega](https://github.com/donald-e-boyce/hexrd/wiki/imageseries-omega)
 * [usage](https://github.com/donald-e-boyce/hexrd/wiki/(https://github.com/donald-e-boyce/hexrd/wiki/))
 * [stats](https://github.com/donald-e-boyce/hexrd/wiki/imageseries-stats)
-* [load options](https://github.com/donald-e-boyce/hexrd/wiki/ims-load-options.md)
+* [load options](https://github.com/donald-e-boyce/hexrd/wiki/ims-load-options)
 * [processed imageseries](https://github.com/donald-e-boyce/hexrd/wiki/processed-ims)
