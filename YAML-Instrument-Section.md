@@ -1,4 +1,8 @@
-Below is an example. 
+Below is an example. There are several sections.
+
+* `beam`: defines the beam properties
+  - `energy`: in keV
+  - `vector`: direction of beam in polar coordinates
 
 ***
 
