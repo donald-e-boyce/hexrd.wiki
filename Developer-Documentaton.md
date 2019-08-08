@@ -4,4 +4,4 @@
 ### Packages and Modules
 
 * [config](https://github.com/donald-e-boyce/hexrd/wiki/Config-Package)
-* [imageseries](https://github.com/donald-e-boyce/hexrd/wiki/imageseries)
+* [imageseries](https://github.com/donald-e-boyce/hexrd/wiki/overview)
