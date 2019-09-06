@@ -32,3 +32,4 @@
 * `corner_lr`: (get)
 * `corner_ur`: (get)
 * `tvec`: (set/get)
+* `tilt`: (set/get)
