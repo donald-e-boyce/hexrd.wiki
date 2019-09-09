@@ -15,10 +15,10 @@
 * `name`: (set/get) name of detector
 * `rows`: (set/get) number of rows in detector
 * `cols`: (set/get) number of columns 
-* `pixel_size_row`: 
-* `pixel_size_col`: 
-* `pixel_area`: 
-* `saturation_level`: 
+* `pixel_size_row`: (set/get) horizontal pixel size
+* `pixel_size_col`: (set/get) vertical pixel size
+* `pixel_area`: (get) area of pixel
+* `saturation_level`: (set/get) real or `None`
 * `panel_buffer`: (what is this?)
 * `roi`: (set/get) region of interest; a sequence of vertices defining a polygon
 * `row_dim`: 
@@ -31,5 +31,11 @@
 * `corner_ll`: (get)
 * `corner_lr`: (get)
 * `corner_ur`: (get)
-* `tvec`: (set/get)
-* `tilt`: (set/get)
+* `tvec`: (set/get) is this same as oscillation stage
+* `tilt`: (set/get) is this chi?
+* `evec`: (set/get) eta vector
+* `distortion`: (set/get) distortion function (to be updated)
+* `beam_position`: (get) position of beam intersection in detector coordinates
+* `pixel_coords`: (get) system of pixel coordinates (*is this used?*)
+* `calibration_parameters`: (get) returns tilt, tvec and distortion parameters
+* `calibration_flags`: (set/get) true/false array ?
