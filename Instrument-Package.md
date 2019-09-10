@@ -27,12 +27,12 @@
 * `row_edge_vec`:
 * `col_pixel_vec`:
 * `col_edge_vec`:
-* `corner_ul`: (get)
+* `corner_ul`: (get) needed?
 * `corner_ll`: (get)
 * `corner_lr`: (get)
 * `corner_ur`: (get)
-* `tvec`: (set/get) is this same as oscillation stage
-* `tilt`: (set/get) is this chi?
+* `tvec`: (set/get)
+* `tilt`: (set/get)
 * `evec`: (set/get) eta vector
 * `distortion`: (set/get) distortion function (to be updated)
 * `beam_position`: (get) position of beam intersection in detector coordinates
