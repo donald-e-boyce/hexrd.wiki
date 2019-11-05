@@ -31,10 +31,10 @@ In the second example, there are four wedges, each with 240 frames. The wedges g
 * `__init__`(self, nframes):
   instatiate with the number of frames.
 
-* (property) `omegas`:
+* `omegas`: (property)
   n x 2 array of omega values
 
-* (property) `nwedges`:
+* `nwedges`: (property) 
   number of wedges
 
 * `addwedge_(self, ostart, ostop, nsteps, loc=None)`:
@@ -43,7 +43,7 @@ In the second example, there are four wedges, each with 240 frames. The wedges g
 * `delwedge_(self, i)`:
   delete wedge i
 
-* (property) `wframes`:
+* `wframes`: (property) 
   number of steps in each wedge
 
 * `save_omegas(self, fname)`:
